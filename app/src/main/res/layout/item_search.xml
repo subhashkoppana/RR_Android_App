@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="@dimen/_6sdp"
+    app:cardBackgroundColor="@color/card_color_exit"
+    app:cardCornerRadius="@dimen/_10sdp"
+    app:cardElevation="@dimen/_4sdp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/list_item"
+        android:padding="@dimen/_8sdp">
+
+
+        <ImageView
+            android:id="@+id/iv_pic_search"
+            android:layout_width="@dimen/_45sdp"
+            android:layout_height="@dimen/_45sdp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/app_name"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:srcCompat="@drawable/user_img1" />
+
+
+        <TextView
+            android:id="@+id/tv_name_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:layout_marginEnd="8dp"
+            android:gravity="center|start"
+            android:textAllCaps="false"
+            android:textColor="@color/colorblack"
+            android:textSize="@dimen/_12ssp"
+            app:fontFamily="@font/montserrat_semibold"
+            app:layout_constraintEnd_toStartOf="@+id/civ_inout_searchl"
+            app:layout_constraintStart_toEndOf="@+id/iv_pic_search"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tv_entrytime_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center|start"
+            android:textAllCaps="false"
+            android:textColor="@color/colorblack"
+            android:textSize="@dimen/_8ssp"
+            app:fontFamily="@font/montserrat_medium"
+            app:layout_constraintStart_toStartOf="@+id/tv_name_search"
+            app:layout_constraintTop_toBottomOf="@+id/tv_name_search" />
+        <TextView
+            android:id="@+id/tv_exittime_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center|start"
+            android:textAllCaps="false"
+            android:textColor="@color/colorblack"
+            android:textSize="@dimen/_8ssp"
+            app:fontFamily="@font/montserrat_medium"
+            app:layout_constraintStart_toStartOf="@+id/tv_entrytime_search"
+            app:layout_constraintTop_toBottomOf="@+id/tv_entrytime_search" />
+
+
+
+
+
+
+        <TextView
+            android:id="@+id/tv_mobile_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center|start"
+            android:textAllCaps="false"
+            android:textColor="@color/colorblack"
+            android:textSize="@dimen/_8ssp"
+            app:fontFamily="@font/montserrat_medium"
+            app:layout_constraintStart_toStartOf="@+id/tv_exittime_search"
+            app:layout_constraintTop_toBottomOf="@+id/tv_exittime_search" />
+
+        <TextView
+            android:id="@+id/tv_regno_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center|start"
+            android:textAllCaps="false"
+            android:textColor="@color/colorblack"
+            android:textSize="@dimen/_8ssp"
+            app:fontFamily="@font/montserrat_medium"
+            app:layout_constraintStart_toStartOf="@+id/tv_name_search"
+            app:layout_constraintTop_toBottomOf="@+id/tv_mobile_search" />
+
+        <TextView
+            android:id="@+id/tv_Addrs_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center|start"
+            android:textAllCaps="false"
+            android:textColor="@color/colorblack"
+            android:textSize="@dimen/_8ssp"
+            app:fontFamily="@font/montserrat_medium"
+            app:layout_constraintStart_toStartOf="@+id/tv_name_search"
+            app:layout_constraintTop_toBottomOf="@+id/tv_regno_search" />
+
+
+
+        <TextView
+            android:id="@+id/tv_seekauth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/seekauth"
+            android:background="@drawable/custombutton_childsafety"
+            android:paddingTop="@dimen/_3sdp"
+            android:paddingBottom="@dimen/_3sdp"
+            android:paddingLeft="@dimen/_5sdp"
+            android:paddingRight="@dimen/_5sdp"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_10sdp"
+            android:visibility="gone"
+            android:layout_marginTop="@dimen/_5sdp"
+            app:layout_constraintStart_toStartOf="@+id/tv_name_search"
+            app:layout_constraintTop_toBottomOf="@+id/tv_Addrs_search"
+            app:fontFamily="@font/montserrat_medium" />
+
+<LinearLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:id="@+id/civ_inout_searchl"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+    >
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/civ_inout_search"
+                android:layout_width="@dimen/_28sdp"
+                android:layout_height="@dimen/_28sdp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/app_name"
+                android:layout_centerInParent="true"
+                app:srcCompat="@color/colorAccent"/>
+            <TextView
+                android:id="@+id/tv_inout_search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:textAllCaps="false"
+                android:textColor="@color/colorwhite"
+                android:textSize="@dimen/_9ssp"
+                app:fontFamily="@font/montserrat_semibold"/>
+        </RelativeLayout>
+
+
+        <ImageView
+            android:id="@+id/iv_call_search"
+            android:layout_width="@dimen/_28sdp"
+            android:layout_height="@dimen/_28sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:background="@android:color/transparent"
+            android:contentDescription="@string/app_name"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/ic_phone_call" />
+
+</LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.cardview.widget.CardView>

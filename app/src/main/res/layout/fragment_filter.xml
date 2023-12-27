@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/linearFilter"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/rounded_shape_filter"
+    >
+
+        <ImageView
+            android:id="@+id/img_close"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="center_vertical|right"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            app:srcCompat="@drawable/ic_close"
+            />
+
+        <TextView
+            android:id="@+id/tv_filteby"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/filterby"
+            android:textColor="@color/blacklight"
+            android:textSize="@dimen/_14sdp"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            app:fontFamily="@font/montserrat_semibold"
+            />
+
+            <TextView
+                android:id="@+id/filter1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:padding="@dimen/_15sdp"
+                android:textColor="@color/black"
+                android:layout_alignParentLeft="true"
+                android:textSize="@dimen/_14sdp"
+                app:fontFamily="@font/montserrat_semibold"
+                />
+
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="1dp"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:background="#9E9E9E"></LinearLayout>
+
+
+            <TextView
+                android:id="@+id/filter2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/_15sdp"
+                android:textColor="@color/black"
+                android:layout_alignParentLeft="true"
+                android:textSize="@dimen/_14sdp"
+                app:fontFamily="@font/montserrat_semibold"
+                />
+
+
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="1dp"
+            android:id="@+id/view111"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:background="#9E9E9E"/>
+
+
+            <TextView
+                android:id="@+id/filter3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/out"
+                android:visibility="gone"
+                android:padding="@dimen/_15sdp"
+                android:textColor="@color/black"
+                android:layout_alignParentLeft="true"
+                android:textSize="@dimen/_14sdp"
+                app:fontFamily="@font/montserrat_semibold"
+                />
+
+
+
+
+</LinearLayout>

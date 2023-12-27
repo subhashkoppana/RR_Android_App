@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    tools:context=".Activities.LoginActivity">
+
+    <ImageView
+        android:id="@+id/iv_applogo_login1"
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_78sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/applogo" />
+
+
+
+    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+        android:id="@+id/et_idmob_login"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_13sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:ems="10"
+        android:hint=""
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:paddingTop="@dimen/_5sdp"
+        android:paddingBottom="@dimen/_15sdp"
+        android:text=""
+        android:textColor="@color/color_black_70percent"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/ccp_login"
+        app:layout_constraintTop_toBottomOf="@+id/linear_mobile" />
+
+    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+        android:id="@+id/et_password_login"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_13sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:ems="10"
+        android:hint=""
+        android:inputType="textPassword"
+        android:paddingTop="5dp"
+        android:paddingBottom="@dimen/_12sdp"
+        android:text=""
+        android:textColor="@color/black"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linear_password" />
+
+
+    <ImageButton
+        android:id="@+id/iv_visibilty"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="@dimen/_4sdp"
+        android:layout_marginBottom="@dimen/_4sdp"
+        android:background="@android:color/transparent"
+        app:layout_constraintBottom_toBottomOf="@+id/et_password_login"
+        app:layout_constraintEnd_toEndOf="@+id/et_password_login"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/et_password_login"
+        app:srcCompat="@drawable/ic_visibility" />
+
+
+    <ImageView
+        android:id="@+id/iv_applogo_login"
+        android:layout_width="130dp"
+        android:layout_height="78dp"
+        android:visibility="invisible"
+        android:contentDescription="@string/app_name"
+        android:scaleType="centerInside"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_forgotpswrd"
+        app:srcCompat="@drawable/applogo" />
+
+    <ImageView
+        android:id="@+id/iv_bottombgnd_login"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_applogo_login"
+        app:layout_constraintVertical_bias="1.0"
+        app:srcCompat="@drawable/buildingsview" />
+
+    <TextView
+        android:id="@+id/tv1_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_18sdp"
+        android:visibility="gone"
+        android:text="@string/login"
+        android:textAllCaps="true"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_23ssp"
+        app:fontFamily="@font/montserrat_bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/linear_mobile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/iv_applogo_login1"
+        tools:ignore="MissingConstraints">
+    <TextView
+        android:id="@+id/tv2_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_25sdp"
+        android:text="@string/mobileno"
+        android:textAllCaps="true"
+        android:textColor="@color/blacklight"
+        android:textSize="@dimen/_10ssp"
+        app:fontFamily="@font/montserrat_regular"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_25sdp"
+            android:text="*"
+            android:textAllCaps="true"
+            android:textColor="@color/red"
+            android:textSize="@dimen/_10ssp"
+            app:fontFamily="@font/montserrat_regular"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linear_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/et_idmob_login"
+        tools:ignore="MissingConstraints">
+    <TextView
+        android:id="@+id/tv3_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:text="@string/password"
+        android:textAllCaps="true"
+        android:textColor="@color/color_black_70percent"
+        android:textSize="@dimen/_10ssp"
+        app:fontFamily="@font/montserrat_regular"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_idmob_login" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:text="*"
+            android:textAllCaps="true"
+            android:textColor="@color/red"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:textSize="@dimen/_10ssp"
+            app:fontFamily="@font/montserrat_regular"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            />
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tv_forgotpswrd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:text="@string/forgotpassword"
+        android:textAllCaps="false"
+        android:textColor="@color/colorAccent"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_medium"
+        app:layout_constraintEnd_toEndOf="@+id/et_password_login"
+        app:layout_constraintStart_toStartOf="@+id/et_password_login"
+        app:layout_constraintTop_toBottomOf="@+id/cardvw1_login" />
+
+
+    <TextView
+        android:id="@+id/tv_toggle_login"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:padding="@dimen/_4sdp"
+        android:text="@string/useid"
+        android:textAllCaps="false"
+        android:textColor="@color/colorAccent"
+        android:textSize="@dimen/_13ssp"
+        app:fontFamily="@font/montserrat_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/et_password_login" />
+
+
+    <View
+        android:id="@+id/view_login"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/color_black50percent"
+        app:layout_constraintEnd_toEndOf="@+id/ccp_login"
+        app:layout_constraintStart_toStartOf="@+id/ccp_login"
+        app:layout_constraintTop_toBottomOf="@+id/ccp_login" />
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardvw1_login"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:layout_marginBottom="@dimen/_16sdp"
+        app:cardCornerRadius="@dimen/_4sdp"
+        app:cardElevation="@dimen/_4sdp"
+        app:layout_constraintBottom_toTopOf="@+id/guideline_hrzntl_login"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_toggle_login"
+        app:layout_constraintVertical_bias="0.52">
+
+        <Button
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/custombutton"
+            android:text="@string/login"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            app:fontFamily="@font/montserrat_semibold" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_hrzntl_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintGuide_percent="0.7"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.hbb20.CountryCodePicker
+        android:id="@+id/ccp_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:background="@null"
+        android:ems="10"
+        android:paddingTop="0dp"
+        app:ccpDialog_keyboardAutoPopup="true"
+        app:ccp_autoFormatNumber="true"
+        app:ccp_contentColor="@color/black"
+        app:ccp_defaultPhoneCode="233"
+        app:ccp_showArrow="false"
+        app:ccp_showFlag="false"
+        app:ccp_showFullName="false"
+        app:ccp_showNameCode="false"
+        app:ccp_textGravity="CENTER"
+        app:ccp_textSize="@dimen/_14ssp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/et_idmob_login" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

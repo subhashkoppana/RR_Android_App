@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/swipe_exit"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <include
+        android:id="@+id/toolbarlyt_homepage"
+        layout="@layout/toolbarlyt_package"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true" />
+
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_below="@+id/toolbarlyt_homepage"
+        android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardResidentList"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_alignParentTop="true"
+            android:layout_margin="@dimen/_10sdp"
+            app:cardCornerRadius="@dimen/_5sdp"
+            tools:ignore="MissingConstraints">
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                >
+                <ImageView
+                    android:id="@+id/img_edt"
+                    android:layout_width="@dimen/_16sdp"
+                    android:layout_height="@dimen/_16sdp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="@dimen/_15sdp"
+                    app:srcCompat="@drawable/ic_downarrow"
+
+                    />
+
+                <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                    android:id="@+id/spinner_resident"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_40sdp"
+                    android:background="@null"
+                    android:focusable="false"
+                    android:gravity="left|center"
+                    android:inputType="textCapSentences"
+                    android:paddingLeft="@dimen/_20sdp"
+                    android:text=""
+                    android:textColor="@color/blacklight"
+                    android:textColorHint="@color/colorblack_50percent"
+                    android:textSize="@dimen/_14ssp"
+                    app:fontFamily="@font/montserrat_medium" />
+
+               <!-- <androidx.appcompat.widget.AppCompatSpinner
+                    android:id="@+id/spinner_resident"
+                    android:layout_width="fill_parent"
+                    android:layout_height="match_parent"
+                    android:layout_alignParentLeft="true"
+                    android:paddingLeft="@dimen/_15sdp"
+                    android:layout_gravity="center_vertical"
+                    style="@style/SpinnerwithNoArrow"
+                    android:layout_marginLeft="0dp"/>-->
+            </RelativeLayout>
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardpackagename"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_below="@+id/cardResidentList"
+            android:layout_margin="@dimen/_10sdp"
+            app:cardCornerRadius="@dimen/_5sdp"
+            app:cardElevation="@dimen/_4sdp"
+            tools:ignore="MissingConstraints"
+            android:visibility="gone">
+
+            <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                android:id="@+id/et_packagename"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:background="@null"
+                android:hint="@string/packagename"
+                android:inputType="textCapSentences"
+                android:textColorHint="@color/colorblack_50percent"
+                android:paddingLeft="@dimen/_20sdp"
+                android:text=""
+                android:gravity="left|center"
+                android:textColor="@color/blacklight"
+                android:textSize="@dimen/_14ssp"
+                app:fontFamily="@font/montserrat_medium" />
+
+        </androidx.cardview.widget.CardView>
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardCurierName"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_below="@+id/cardResidentList"
+        android:layout_margin="@dimen/_10sdp"
+        app:cardCornerRadius="@dimen/_5sdp"
+        app:cardElevation="@dimen/_4sdp"
+        tools:ignore="MissingConstraints">
+
+        <com.redrhino.rrgatekeeper.Utils.CustomEditText
+            android:id="@+id/edt_currierName"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:background="@null"
+            android:hint="@string/couriernamem"
+            android:inputType="textCapSentences"
+            android:textColorHint="@color/colorblack_50percent"
+            android:paddingLeft="@dimen/_20sdp"
+            android:text=""
+            android:gravity="left|center"
+            android:textColor="@color/blacklight"
+            android:textSize="@dimen/_14ssp"
+            app:fontFamily="@font/montserrat_medium" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardNoOfItems"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_below="@+id/cardCurierName"
+        android:layout_margin="@dimen/_10sdp"
+        app:cardCornerRadius="@dimen/_5sdp"
+        app:cardElevation="@dimen/_4sdp"
+        tools:ignore="MissingConstraints">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginRight="@dimen/_15sdp"
+                android:layout_centerVertical="true">
+
+                <TextView
+                    android:id="@+id/img_minus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="-"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/_28sdp"
+                    app:fontFamily="@font/montserrat_semibold" />
+
+                <TextView
+                    android:id="@+id/tv_numbers"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:text="0"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/_22sdp"
+                    app:fontFamily="@font/montserrat_medium" />
+                <TextView
+                    android:id="@+id/img_plus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:text="+"
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/_28sdp"
+                    app:fontFamily="@font/montserrat_semibold" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tv_noofitems"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentLeft="true"
+                android:layout_centerVertical="true"
+                android:textColor="@color/colorblack_50percent"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:text="@string/noofitemsm"
+                android:textSize="@dimen/_14sdp"
+                app:fontFamily="@font/montserrat_medium" />
+        </RelativeLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardDescription"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_100sdp"
+        android:layout_below="@+id/cardNoOfItems"
+        android:layout_margin="@dimen/_10sdp"
+        app:cardCornerRadius="@dimen/_5sdp"
+        app:cardElevation="@dimen/_4sdp"
+        tools:ignore="MissingConstraints">
+
+        <com.redrhino.rrgatekeeper.Utils.CustomEditText
+            android:id="@+id/edtdescription"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_80sdp"
+            android:background="@null"
+            android:hint="@string/descriptionpackagesm"
+            android:inputType="textCapSentences"
+            android:text=""
+            android:paddingLeft="@dimen/_20sdp"
+            android:paddingTop="@dimen/_10sdp"
+            android:gravity="top|left"
+            android:textColor="@color/black"
+            android:textColorHint="@color/colorblack_50percent"
+            android:textSize="@dimen/_14ssp"
+            app:fontFamily="@font/montserrat_medium" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/const_uploadphoto"
+    android:layout_width="match_parent"
+        android:layout_height="@dimen/_40sdp"
+    android:layout_margin="@dimen/_10sdp"
+    android:background="@drawable/custombutton_stroke"
+    android:layout_below="@+id/cardDescription">
+
+        <TextView
+            android:id="@+id/tv_unplanned_entry"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_50sdp"
+            android:drawablePadding="@dimen/_10sdp"
+            android:drawableRight="@drawable/ic_camera_addpackage"
+            android:gravity="center"
+            android:text="@string/uploadimage"
+            android:textColor="@color/colorAccent"
+            android:textSize="@dimen/_14ssp"
+            app:fontFamily="@font/montserrat_semibold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+        <FrameLayout
+            android:id="@+id/frame_photo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical|center_horizontal"
+            android:layout_below="@+id/const_uploadphoto"
+            app:layout_constraintTop_toTopOf="parent"
+            android:visibility="gone"
+            android:layout_centerHorizontal="true"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+
+    <ImageView
+        android:id="@+id/img_photo"
+        android:layout_width="@dimen/_100sdp"
+        android:layout_height="@dimen/_100sdp"
+        app:srcCompat="@drawable/ic_menu_profile"
+        android:scaleType="fitXY"
+        ></ImageView>
+
+            <ImageView
+                android:id="@+id/img_close"
+                android:layout_width="@dimen/_16sdp"
+                android:layout_height="@dimen/_16sdp"
+                android:layout_gravity="top|right"
+                app:srcCompat="@drawable/ic_close"
+                ></ImageView>
+        </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:id="@+id/constraint_submit"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_margin="@dimen/_10sdp"
+        android:background="@drawable/custombutton"
+        android:layout_below="@+id/img_photo">
+        <TextView
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:gravity="center"
+            android:text="@string/submit"
+            android:textAllCaps="true"
+            android:textColor="@color/colorwhite"
+            android:textSize="@dimen/_14ssp"
+            android:drawableRight="@drawable/ic_camera"
+            app:fontFamily="@font/montserrat_semibold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

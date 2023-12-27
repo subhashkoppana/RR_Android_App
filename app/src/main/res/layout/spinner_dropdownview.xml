@@ -1,0 +1,12 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tv_dropdwn"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text=""
+    app:fontFamily="@font/montserrat_semibold"
+    android:gravity="start"
+    android:textSize="@dimen/_12sdp"
+    android:padding="@dimen/_10sdp"
+    android:textColor="@color/colorblack"
+    android:singleLine="true" />

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.redrhino.rrgatekeeper.Utils.CustomEditText
+            android:id="@+id/spinner_search_bar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_35sdp"
+            android:background="@drawable/custombutton_stroke"
+            android:ems="10"
+            android:inputType="textCapSentences"
+            android:fontFamily="@font/montserrat_medium"
+            android:gravity="center|start"
+            android:hint="Search Here"
+            android:padding="@dimen/_8sdp"
+            android:layout_margin="@dimen/_8sdp"
+            android:textColor="@color/colorblack"
+            android:textColorHint="@color/colorblack_50percent"
+            android:textSize="@dimen/_12ssp" />
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_8sdp">
+
+            <TextView
+                android:id="@+id/tv_nodata"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/noresults"
+                android:textAllCaps="false"
+                android:textColor="@color/colorblack_50percent"
+                android:textSize="@dimen/_16ssp"
+                android:layout_centerInParent="true"
+                app:fontFamily="@font/montserrat_medium"
+                />
+            <ListView
+                android:id="@+id/listView"
+                android:divider="@color/colorblack_50percent"
+                android:dividerHeight="1dp"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"/>
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/tvsubmit"
+            android:layout_width="@dimen/_150sdp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="@dimen/_16sdp"
+            android:layout_gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:text="@string/submit"
+            android:background="@drawable/custombutton"
+            android:textAllCaps="true"
+            android:textColor="@color/colorwhite"
+            android:textSize="@dimen/_14sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            app:fontFamily="@font/montserrat_semibold"
+            android:visibility="gone"
+            />
+    </LinearLayout>
+</FrameLayout>

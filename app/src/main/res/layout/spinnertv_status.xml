@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/tv_status_spnrItem"
+    style="?android:attr/spinnerItemStyle"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:fontFamily="@font/montserrat_medium"
+    android:gravity="start"
+    android:paddingTop="@dimen/_2sdp"
+    android:paddingBottom="@dimen/_4sdp"
+    android:singleLine="true"
+    android:text=""
+    android:textColor="@color/colorwhite"
+    android:textSize="@dimen/_9ssp"
+    app:drawableRightCompat="@drawable/dropdown_white" />

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FB4248</color>
+    <color name="colorPrimaryDark">#D94449</color>
+    <color name="colorAccent">#FB4248</color>  <!--default statusbar color-->
+
+    <color name="colorwhite">#FFFFFF</color>
+    <color name="colorblack">#000000</color>
+    <color name="colorblack_50percent">#807E7E7E</color>
+    <color name="colorgrey">#707070</color>
+    <color name="color_lightgrey">#E6E6E6</color>
+    <color name="color_lightergrey">#F2F2F2</color>
+    <color name="card_color_alerts">#F3F3F3</color>
+    <color name="card_color_exit">#F2F2F2</color>
+    <color name="color_statusresolved">#C4C4C4</color>
+    <color name="tab_default">#AFAFAF</color>
+    <color name="color_black30percent">#4D000000</color>
+    <color name="color_allow_green">#71C341</color>
+    <color name="darkgreen">#0D7506</color>
+    <color name="blue">#3BCCD1</color>
+    <color name="blue1">#2676DA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="red">#F31E0F</color>
+    <color name="black">#000000</color>
+    <color name="blacklight">#B0000000</color>
+    <color name="yellow">#FFC35C</color>
+    <color name="orange">#FFA500</color>
+    <color name="color_black50percent">#80000000</color>
+    <color name="color_black_70percent">#B3000000</color>
+
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_black">#000000</color>
+    <color name="color_notifcard">#F3F3F3</color>
+
+    <color name="transparent">#0000</color>
+    <color name="light_new_gray">#C45C5C5C</color>
+    <color name="light_gray">#C4C4C4</color>
+    <color name="very_light_gray">#F3F0F0</color>
+
+
+
+</resources>

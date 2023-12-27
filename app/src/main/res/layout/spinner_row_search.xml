@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.redrhino.rrgatekeeper.Utils.CustomEditText xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/et_searchView"
+android:layout_width="match_parent"
+android:layout_height="@dimen/_35sdp"
+android:layout_margin="@dimen/_8sdp"
+android:background="@drawable/custombutton_stroke"
+android:ems="10"
+android:inputType="textCapSentences"
+android:fontFamily="@font/montserrat_medium"
+android:gravity="center|start"
+android:hint="Search Here"
+android:padding="@dimen/_8sdp"
+android:textColor="@color/colorblack"
+android:textColorHint="@color/colorblack_50percent"
+android:textSize="@dimen/_12ssp" />

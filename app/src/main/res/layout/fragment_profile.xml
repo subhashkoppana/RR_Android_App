@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorwhite"
+    tools:context=".Fragments.ProfileFragment">
+
+    <include
+        android:id="@+id/toolbarlyt_homepage"
+        layout="@layout/toolbarlyt_package"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true" />
+
+    <!--<androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">-->
+
+    <!--  <androidx.constraintlayout.widget.Guideline
+          android:id="@+id/guideline_hrzntl_profile"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:orientation="horizontal"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintGuide_percent="0.5"
+          app:layout_constraintTop_toTopOf="parent"
+          app:layout_constraintVertical_bias="0.52" />
+-->
+
+    <ImageView
+        android:id="@+id/civ_profilebgnd"
+        android:layout_width="@dimen/_70sdp"
+        android:layout_height="@dimen/_70sdp"
+        android:layout_marginTop="@dimen/_35sdp"
+        android:background="@color/color_lightgrey"
+        app:layout_constraintBottom_toTopOf="@+id/tv_locationtitle_profile"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.110000014" />
+    <ImageView
+        android:id="@+id/iv_userpic_profile"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_35sdp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="@+id/civ_profilebgnd"
+        app:layout_constraintEnd_toEndOf="@+id/civ_profilebgnd"
+        app:layout_constraintStart_toStartOf="@+id/civ_profilebgnd"
+        app:layout_constraintTop_toTopOf="@+id/civ_profilebgnd"
+        app:srcCompat="@drawable/ic_user" />
+
+    <ImageView
+        android:id="@+id/iv_loctn_profile"
+        android:layout_width="@dimen/_25sdp"
+        android:layout_height="@dimen/_35sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:contentDescription="@string/app_name"
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toEndOf="@+id/civ_profilebgnd"
+        app:layout_constraintStart_toStartOf="@+id/civ_profilebgnd"
+        app:layout_constraintTop_toBottomOf="@+id/tv_addrs1_profile"
+        app:srcCompat="@drawable/ic_location" />
+
+
+    <TextView
+        android:id="@+id/tv_name_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:text=""
+        android:textAllCaps="false"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/civ_profilebgnd" />
+
+    <TextView
+        android:id="@+id/tv_mobile_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAllCaps="false"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_name_profile" />
+
+    <TextView
+        android:id="@+id/tv_email_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAllCaps="false"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_12ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_mobile_profile" />
+
+    <TextView
+        android:id="@+id/tv_userid_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textAllCaps="false"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_email_profile" />
+
+    <TextView
+        android:id="@+id/tv_changepswd_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/changepswrd"
+        android:textAllCaps="false"
+        android:textColor="@color/colorAccent"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintBottom_toTopOf="@+id/tv_locationtitle_profile"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_userid_profile"
+        app:layout_constraintVertical_bias="0.65999997" />
+
+    <TextView
+        android:id="@+id/tv_locationtitle_profile"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_32sdp"
+        android:background="#F1F1F1"
+        android:gravity="center"
+        android:text="@string/location"
+        android:textAllCaps="false"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_12ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.57" />
+
+    <TextView
+        android:id="@+id/tv_addrs1_profile"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:gravity="center"
+        android:text=""
+        android:textAllCaps="false"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_14ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_locationtitle_profile" />
+
+    <TextView
+        android:id="@+id/tv_detailadrs_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:gravity="center"
+        android:text=""
+        android:textAllCaps="false"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_12ssp"
+        app:fontFamily="@font/montserrat_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/iv_loctn_profile" />
+
+    <TextView
+        android:id="@+id/tv_logout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_16sdp"
+        android:layout_marginEnd="@dimen/_16sdp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Logout"
+        android:textAllCaps="true"
+        android:textColor="@color/colorblack"
+        android:textSize="@dimen/_17ssp"
+        app:fontFamily="@font/montserrat_semibold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:id="@+id/vw1_profile"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginBottom="@dimen/_8sdp"
+        android:background="@color/colorAccent"
+        app:layout_constraintBottom_toTopOf="@+id/tv_locationtitle_profile"
+        app:layout_constraintEnd_toEndOf="@+id/tv_changepswd_profile"
+        app:layout_constraintStart_toStartOf="@+id/tv_changepswd_profile"
+        app:layout_constraintTop_toBottomOf="@+id/tv_changepswd_profile"
+        app:layout_constraintVertical_bias="0.0" />
+
+
+
+
+    <!-- </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>

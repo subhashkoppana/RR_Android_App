@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_menu_profile_selected"
+        android:title="@string/profile" />
+
+    <item
+        android:id="@+id/nav_alert"
+        android:icon="@drawable/ic_menu_alerts"
+
+        android:title="@string/alert" />
+
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/ic_menu_search"
+        android:title="@string/search" />
+
+    <item
+        android:id="@+id/nav_entry"
+        android:icon="@drawable/ic_menu_entry"
+        android:title="@string/entry" />
+
+    <item
+        android:id="@+id/nav_exit"
+        android:icon="@drawable/ic_menu_exit"
+        android:title="@string/exit" />
+
+    <item
+        android:id="@+id/nav_package"
+        android:icon="@drawable/ic_menu_packages"
+        android:title="@string/packages" />
+
+    <item
+        android:id="@+id/nav_materialout"
+        android:icon="@drawable/ic_menu_material_out"
+        android:title="@string/materialmovement" />
+
+
+
+    <item
+        android:id="@+id/nav_childsaftey"
+        android:icon="@drawable/ic_menu_chilsatey"
+        android:title="@string/childsafety" />
+
+    <item
+        android:id="@+id/nav_residentdirectory"
+        android:icon="@drawable/ic_menu_directory"
+        android:title="@string/app_name" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_menu_logout"
+        android:title="@string/logout" />
+</menu>

@@ -1,0 +1,472 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorwhite"
+    tools:context=".Fragments.GuestVisitorFragment">
+
+
+    <ScrollView
+        android:id="@+id/scrollview_guestvstr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw1_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/spnr_resident_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:focusable="false"
+                        android:drawableRight="@drawable/dropdown"
+                        android:drawableEnd="@drawable/dropdown"
+                        android:fontFamily="@font/montserrat_medium"
+                        android:gravity="center|start"
+                        android:paddingEnd="@dimen/_12sdp"
+                        android:paddingStart="@dimen/_12sdp"
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp" />
+
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw2_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw1_guestvstr">
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_name_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:ems="10"
+                        android:hint="@string/namem"
+                        android:paddingStart="@dimen/_12sdp"
+                        android:paddingEnd="@dimen/_12sdp"
+                        android:text=""
+                        android:inputType="textCapSentences"
+                        android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ "
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium" />
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw3_guestvstr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw2_guestvstr">
+
+
+                    <com.hbb20.CountryCodePicker
+                        android:id="@+id/ccp_guestvstr"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_vertical"
+                        android:background="@null"
+                        android:ems="10"
+                        android:paddingTop="0dp"
+                        app:ccpDialog_keyboardAutoPopup="true"
+                        app:ccp_autoFormatNumber="true"
+                        app:ccp_contentColor="@color/colorblack"
+                        app:ccp_showArrow="false"
+                        app:ccp_showFlag="false"
+                        app:ccp_showFullName="false"
+                        app:ccp_showNameCode="false"
+                        app:ccp_textGravity="LEFT"
+                        app:ccp_textSize="@dimen/_14ssp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintHorizontal_bias="0.0"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="@+id/et_mobile_inviteguest" />
+
+                <!--    set default country here first in xml else it will not apply from java-->
+
+
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw31_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/cardvw3_guestvstr"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw2_guestvstr">
+
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_mobile_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:cursorVisible="true"
+                        android:textCursorDrawable="@null"
+                        android:background="@null"
+                        android:gravity="start|center"
+                        android:hint="@string/mobilem"
+                        android:digits="0123456789- "
+                        android:inputType="phone|textNoSuggestions"
+
+                        android:paddingStart="@dimen/_12sdp"
+                        android:paddingEnd="@dimen/_8sdp"
+                        android:text=""
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/ccp_guestvstr"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw4_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw3_guestvstr">
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_purpose_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@null"
+                        android:ems="10"
+                        android:imeOptions="flagForceAscii"
+                        android:inputType="textCapSentences"
+                        android:hint="@string/purposem"
+                        android:paddingStart="@dimen/_12sdp"
+                        android:paddingEnd="@dimen/_12sdp"
+                        android:text=""
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium" />
+
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw5_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw4_guestvstr">
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_vehicleno_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        android:layout_marginEnd="@dimen/_13sdp"
+                        android:digits="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ- "
+                        android:ems="10"
+                        android:background="@null"
+                        android:inputType="text"
+                        android:paddingTop="0dp"
+                        android:hint="@string/vehicleno"
+                        android:text=""
+                        android:gravity="left|center_vertical"
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tv2_addvehicle" />
+
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw6_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw5_guestvstr">
+
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_idno_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        android:layout_marginEnd="@dimen/_13sdp"
+                        android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ "
+                        android:ems="10"
+                        android:background="@null"
+                        android:inputType="text"
+                        android:paddingTop="0dp"
+                        android:hint="@string/idnom"
+                        android:text=""
+                        android:gravity="left|center_vertical"
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/tv2_addvehicle" />
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw5_guestvstr1"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginBottom="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw6_guestvstr">
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_temp_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        android:layout_marginEnd="@dimen/_13sdp"
+                        android:digits="0123456789."
+                        android:ems="10"
+                        android:background="@null"
+                        android:inputType="phone"
+                        android:paddingTop="0dp"
+                        android:hint="@string/temperature"
+                        android:text=""
+                        android:gravity="left|center_vertical"
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"/>
+
+
+
+                </androidx.cardview.widget.CardView>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw5_guestvstr2"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_16sdp"
+                    android:layout_marginBottom="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_5sdp"
+                    app:cardElevation="@dimen/_4sdp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw5_guestvstr1">
+
+                    <com.redrhino.rrgatekeeper.Utils.CustomEditText
+                        android:id="@+id/et_visual_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="@dimen/_13sdp"
+                        android:layout_marginEnd="@dimen/_13sdp"
+                        android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ "
+                        android:ems="10"
+                        android:inputType="textCapSentences"
+                        android:background="@null"
+                        android:paddingTop="0dp"
+                        android:hint="@string/visual_appearance"
+                        android:text=""
+                        android:gravity="left|center_vertical"
+                        android:textColor="@color/colorblack"
+                        android:textColorHint="@color/colorblack_50percent"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_medium"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"/>
+
+
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/const_uploadphoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginTop="@dimen/_24sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    app:layout_constraintTop_toBottomOf="@+id/cardvw5_guestvstr2"
+                    android:background="@drawable/custombutton_stroke" >
+
+                    <TextView
+                        android:id="@+id/tv_unplanned_entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_50sdp"
+                        android:drawablePadding="@dimen/_10sdp"
+                        android:drawableRight="@drawable/ic_camera_addpackage"
+                        android:gravity="center"
+                        android:text="Upload Picture"
+                        android:textColor="@color/colorAccent"
+                        android:textSize="@dimen/_14ssp"
+                        app:fontFamily="@font/montserrat_semibold"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <FrameLayout
+                    android:id="@+id/frame_photo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/_10sdp"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    android:visibility="gone"
+                    app:layout_constraintTop_toBottomOf="@+id/const_uploadphoto"
+                    android:layout_centerHorizontal="true"
+ >
+
+
+                    <ImageView
+                        android:id="@+id/img_photo"
+                        android:layout_width="@dimen/_100sdp"
+                        android:layout_height="@dimen/_100sdp"
+                        app:srcCompat="@drawable/ic_menu_profile"
+                        android:scaleType="fitXY"
+                        ></ImageView>
+
+                    <ImageView
+                        android:id="@+id/img_close"
+                        android:layout_width="@dimen/_16sdp"
+                        android:layout_height="@dimen/_16sdp"
+                        android:layout_gravity="top|right"
+                        app:srcCompat="@drawable/ic_close"
+                        ></ImageView>
+                </FrameLayout>
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardvw8_guestvstr"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_marginStart="@dimen/_16sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:layout_marginEnd="@dimen/_16sdp"
+                    android:layout_marginBottom="@dimen/_16sdp"
+                    app:cardCornerRadius="@dimen/_4sdp"
+                    app:cardElevation="@dimen/_2sdp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/frame_photo"
+                    app:layout_constraintVertical_bias="0.25">
+
+                    <Button
+                        android:id="@+id/btn_submit_guestvstr"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/custombutton"
+                        android:text="@string/submit"
+                        android:textAllCaps="true"
+                        android:textColor="@color/colorwhite"
+                        android:textSize="@dimen/_12ssp"
+                        app:fontFamily="@font/montserrat_semibold" />
+
+                </androidx.cardview.widget.CardView>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <!-- <include
+                 layout="@layout/searchview"
+                 android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 android:layout_marginStart="@dimen/_20sdp"
+                 android:layout_marginTop="@dimen/_53sdp"
+                 android:layout_marginEnd="@dimen/_20sdp" />-->
+
+
+        </FrameLayout>
+
+    </ScrollView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

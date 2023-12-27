@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorwhite"
+    tools:context=".Activities.HomepageActivity">
+
+    <include
+        android:id="@+id/toolbarlyt_homepage"
+        layout="@layout/toolbarlyt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true" />
+
+
+    <fragment
+        android:id="@+id/nav_host_fragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:tag="fragment_tag"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/toolbarlyt_homepage"
+        />
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/relMain"
+        android:layout_below="@+id/toolbarlyt_homepage">
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/viewpager_homepage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#fff"
+        android:layout_above="@+id/cardvw_loctn_home"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardvw1_homepage"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/_45sdp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="@dimen/_8sdp"
+        android:layout_alignParentBottom="true" >
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tablayt_homepage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:tabIndicatorColor="@color/colorAccent"
+            app:tabIndicatorFullWidth="false"
+            app:tabMode="fixed"
+            app:tabSelectedTextColor="@color/colorAccent"
+            app:tabTextColor="@color/tab_default" />
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardvw_loctn_home"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="0dp"
+        android:layout_above="@+id/cardvw1_homepage"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="1.0">
+
+        <TextView
+            android:id="@+id/tv_currentloctn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="@dimen/_8sdp"
+            android:text="Updating current location...."
+            android:textAllCaps="false"
+            android:textColor="@color/colorPrimary"
+            android:background="@color/white"
+            android:textSize="@dimen/_12ssp"
+            app:fontFamily="@font/montserrat_semibold" />
+
+
+    </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>
+</RelativeLayout>
